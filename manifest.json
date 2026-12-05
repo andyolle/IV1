@@ -10,10 +10,16 @@
   "orientation": "any",
   "icons": [
     {
-      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%234f46e5'/%3E%3Crect x='112' y='112' width='288' height='288' rx='44' fill='%23ffffff'/%3E%3Cline x1='112' y1='256' x2='400' y2='256' stroke='%234f46e5' stroke-width='20'/%3E%3Cline x1='256' y1='112' x2='256' y2='256' stroke='%234f46e5' stroke-width='20'/%3E%3C/svg%3E",
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
       "sizes": "512x512",
-      "type": "image/svg+xml",
-      "purpose": "any"
+      "type": "image/png",
+      "purpose": "any maskable"
     }
   ]
 }
